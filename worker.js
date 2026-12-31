@@ -98,13 +98,13 @@ async function handleHostApply(env, data) {
     <p style="margin-top:24px;font-size:13px;color:#3a3a3a;">Reply to this email to respond directly to ${escapeHtml(firstName)}.</p>`);
 
   const userHtml = wrapEmail(`Kia ora ${escapeHtml(firstName)}`,
-    `<p>Thanks for applying to list your van on CampShare. We've received your application and will be in touch within two working days.</p>
+    `<p>Thanks for telling us about your van. We've received your details and will be in touch within two working days.</p>
     <p>In the meantime, if you have any questions, just reply to this email.</p>
     <p style="margin-top:24px;">Ngā mihi,<br/><strong>The CampShare team</strong></p>`);
 
   await Promise.all([
     sendEmail(env, { from: FROM_ADDRESSES.host, to: NOTIFY_TO, subject: `Host application — ${firstName} ${lastName || ''}`.trim(), html: adminHtml, replyTo: email }),
-    sendEmail(env, { from: FROM_ADDRESSES.host, to: email, subject: 'Your CampShare host application', html: userHtml })
+    sendEmail(env, { from: FROM_ADDRESSES.host, to: email, subject: 'Your CampShare hosting enquiry', html: userHtml })
   ]);
 
   return jsonResponse({ ok: true });
@@ -151,13 +151,13 @@ async function handleBuybackEnquiry(env, data) {
     <p style="margin-top:24px;font-size:13px;color:#3a3a3a;">Reply to this email to respond directly.</p>`);
 
   const userHtml = wrapEmail(`Kia ora ${escapeHtml(firstName || '')}`,
-    `<p>Thanks for your buyback enquiry. We've got the details and someone from our team will be in touch within one working day with options that fit what you're after.</p>
+    `<p>Thanks for registering your interest in buyback. We're still planning it, so there are no vans for sale yet. We'll let you know if it launches.</p>
     <p>If you have anything to add in the meantime, just reply to this email.</p>
     <p style="margin-top:24px;">Ngā mihi,<br/><strong>The CampShare team</strong></p>`);
 
   await Promise.all([
     sendEmail(env, { from: FROM_ADDRESSES.buyback, to: NOTIFY_TO, subject: `Buyback enquiry — ${fullName || email}`, html: adminHtml, replyTo: email }),
-    sendEmail(env, { from: FROM_ADDRESSES.buyback, to: email, subject: 'Your CampShare buyback enquiry', html: userHtml })
+    sendEmail(env, { from: FROM_ADDRESSES.buyback, to: email, subject: 'Your CampShare buyback interest', html: userHtml })
   ]);
 
   return jsonResponse({ ok: true });
