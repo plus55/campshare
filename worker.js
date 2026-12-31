@@ -119,8 +119,8 @@ async function handleNewsletter(env, data) {
     <table style="width:100%;border-collapse:separate;border-spacing:0 4px;">${rowsHtml([['Email', email]])}</table>`);
 
   const userHtml = wrapEmail('Kia ora',
-    `<p>Thanks for signing up to the CampShare newsletter.</p>
-    <p>You'll get slow road-trip itineraries, new vans on the platform, and hot pool recommendations — once a month, no spam.</p>
+    `<p>Thanks for leaving your email with CampShare.</p>
+    <p>We'll email you when there are vans to hire.</p>
     <p style="margin-top:24px;">Safe travels,<br/><strong>The CampShare team</strong></p>`);
 
   await Promise.all([
