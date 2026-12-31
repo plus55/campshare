@@ -120,7 +120,7 @@ async function handleNewsletter(env, data) {
 
   const userHtml = wrapEmail('Kia ora',
     `<p>Thanks for signing up to the CampShare newsletter.</p>
-    <p>You'll get slow road-trip itineraries, new vans on the platform, and hot pool recommendations — once a month, no spam.</p>
+    <p>We're not open for bookings yet. We'll email you when the first vans are ready, and send road-trip ideas once a month.</p>
     <p style="margin-top:24px;">Safe travels,<br/><strong>The CampShare team</strong></p>`);
 
   await Promise.all([
