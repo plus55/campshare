@@ -19,7 +19,6 @@
       <ul class="nav-links">
         <li><a href="index.html#updates">Hire a van</a></li>
         <li><a href="list.html" class="active">List your van</a></li>
-        <li><a href="buyback.html">Buyback</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="faq.html">FAQ</a></li>
       </ul>
@@ -38,7 +37,7 @@
       <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center;" class="hero-split">
         <div>
           <div class="hero-eyebrow eyebrow">For owners</div>
-          <h1>Your van pays for itself, <em>if you let it.</em></h1>
+          <h1>Hire out your van <em>when it's parked.</em></h1>
           <p class="lead">Hire your van out when you're not using it. We handle payments and guest ID checks. You set the rate and the calendar, and hold insurance that covers paid hire.</p>
           <div style="margin-top: 2rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
             <a href="https://app.campshare.co.nz/apply" class="btn btn-primary">List your van</a>
@@ -153,7 +152,7 @@
       <div style="text-align: center; margin-bottom: 3rem;">
         <div class="eyebrow">Rather talk first?</div>
         <h2 style="margin: 0.6rem 0 1rem;">Tell us about your van.</h2>
-        <p class="lead">Ready to go? <a href="https://app.campshare.co.nz/apply" style="color: var(--clay); border-bottom: 1px solid var(--clay);">List your van in the booking app</a>. If you have questions first, send us the details and we'll be in touch within two working days.</p>
+        <p class="lead">Ready to go? <a href="https://app.campshare.co.nz/apply" style="color: var(--clay); border-bottom: 1px solid var(--clay);">List your van in the booking app</a>. If you have questions first, send us the details and we'll be in touch.</p>
       </div>
 
       <form id="apply-form" style="display: grid; gap: 1rem;">
@@ -204,14 +203,14 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand"><span class="brand-mark"></span><strong>CampShare</strong></div>
-          <p class="footer-tag">A community of Kiwi campervan owners sharing their vans with travellers.</p>
+          <p class="footer-tag">Campervan hire, direct from local owners.</p>
         </div>
         <div class="footer-col"><h5>Hire</h5><ul><li><a href="index.html#updates">Opening updates</a></li></ul></div>
-        <div class="footer-col"><h5>Own</h5><ul><li><a href="list.html">List your van</a></li><li><a href="buyback.html">Buyback</a></li></ul></div>
+        <div class="footer-col"><h5>Own</h5><ul><li><a href="list.html">List your van</a></li></ul></div>
         <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
         <div class="footer-col"><h5>Legal</h5><ul><li><a href="https://app.campshare.co.nz/terms">Terms</a></li><li><a href="https://app.campshare.co.nz/privacy">Privacy</a></li></ul></div>
       </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> CampShare.</span><span>Ngā mihi nui — travel safe.</span></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> JC Ventures Ltd, trading as CampShare.</span><span>Ngā mihi nui — travel safe.</span></div>
     </div>
   </footer>
 
@@ -245,7 +244,7 @@
           applyForm.innerHTML = `
             <div style="text-align:center; padding:3rem; background:var(--sand); border-radius:var(--radius-lg);">
               <h3>Kia ora — details received.</h3>
-              <p style="color:var(--charcoal-soft); margin-top:1rem;">We'll be in touch within two working days. Check your inbox for a confirmation.</p>
+              <p style="color:var(--charcoal-soft); margin-top:1rem;">We'll be in touch. Check your inbox for a confirmation.</p>
             </div>`;
         } catch (err) {
           btn.textContent = originalText;
