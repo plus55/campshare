@@ -98,7 +98,7 @@ async function handleHostApply(env, data) {
     <p style="margin-top:24px;font-size:13px;color:#3a3a3a;">Reply to this email to respond directly to ${escapeHtml(firstName)}.</p>`);
 
   const userHtml = wrapEmail(`Kia ora ${escapeHtml(firstName)}`,
-    `<p>Thanks for telling us about your van. We've received your details and will be in touch within two working days.</p>
+    `<p>Thanks for telling us about your van. We've received your details and will be in touch.</p>
     <p>In the meantime, if you have any questions, just reply to this email.</p>
     <p style="margin-top:24px;">Ngā mihi,<br/><strong>The CampShare team</strong></p>`);
 
