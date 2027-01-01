@@ -3,8 +3,6 @@
  * Routes:
  *   POST /api/host-apply
  *   POST /api/newsletter
- *   POST /api/buyback-enquiry
- *   POST /api/booking-enquiry
  *   POST /api/general-enquiry
  */
 
@@ -13,8 +11,6 @@ const NOTIFY_TO = 'jontydavies7@gmail.com';
 const FROM_ADDRESSES = {
   host: 'CampShare <hosts@campshare.co.nz>',
   newsletter: 'CampShare <hello@campshare.co.nz>',
-  buyback: 'CampShare <buyback@campshare.co.nz>',
-  booking: 'CampShare <bookings@campshare.co.nz>',
   general: 'CampShare <hello@campshare.co.nz>'
 };
 
@@ -98,13 +94,13 @@ async function handleHostApply(env, data) {
     <p style="margin-top:24px;font-size:13px;color:#3a3a3a;">Reply to this email to respond directly to ${escapeHtml(firstName)}.</p>`);
 
   const userHtml = wrapEmail(`Kia ora ${escapeHtml(firstName)}`,
-    `<p>Thanks for applying to list your van on CampShare. We've received your application and will be in touch within two working days.</p>
+    `<p>Thanks for telling us about your van. We've received your details and will be in touch.</p>
     <p>In the meantime, if you have any questions, just reply to this email.</p>
-    <p style="margin-top:24px;">Ngā mihi,<br/><strong>The CampShare team</strong></p>`);
+    <p style="margin-top:24px;">Ngā mihi,<br/><strong>CampShare</strong></p>`);
 
   await Promise.all([
     sendEmail(env, { from: FROM_ADDRESSES.host, to: NOTIFY_TO, subject: `Host application — ${firstName} ${lastName || ''}`.trim(), html: adminHtml, replyTo: email }),
-    sendEmail(env, { from: FROM_ADDRESSES.host, to: email, subject: 'Your CampShare host application', html: userHtml })
+    sendEmail(env, { from: FROM_ADDRESSES.host, to: email, subject: 'Your CampShare hosting enquiry', html: userHtml })
   ]);
 
   return jsonResponse({ ok: true });
@@ -120,76 +116,12 @@ async function handleNewsletter(env, data) {
 
   const userHtml = wrapEmail('Kia ora',
     `<p>Thanks for signing up to the CampShare newsletter.</p>
-    <p>You'll get slow road-trip itineraries, new vans on the platform, and hot pool recommendations — once a month, no spam.</p>
-    <p style="margin-top:24px;">Safe travels,<br/><strong>The CampShare team</strong></p>`);
+    <p>We're not open for bookings yet. We'll email you when the first vans are ready.</p>
+    <p style="margin-top:24px;">Safe travels,<br/><strong>CampShare</strong></p>`);
 
   await Promise.all([
     sendEmail(env, { from: FROM_ADDRESSES.newsletter, to: NOTIFY_TO, subject: `Newsletter signup — ${email}`, html: adminHtml }),
     sendEmail(env, { from: FROM_ADDRESSES.newsletter, to: email, subject: 'Welcome to CampShare', html: userHtml })
-  ]);
-
-  return jsonResponse({ ok: true });
-}
-
-async function handleBuybackEnquiry(env, data) {
-  const { firstName, lastName, email, phone, when, duration, budget, message } = data;
-  if (!email) return jsonResponse({ error: 'Email required' }, 400);
-
-  const fullName = `${firstName || ''} ${lastName || ''}`.trim();
-
-  const adminHtml = wrapEmail('Buyback enquiry',
-    `<p>Someone is interested in the buyback programme.</p>
-    <table style="width:100%;border-collapse:separate;border-spacing:0 4px;font-size:14px;">${rowsHtml([
-      ['Name', fullName],
-      ['Email', email],
-      ['Phone', phone],
-      ['Travel timing', when],
-      ['Trip length', duration],
-      ['Budget', budget],
-      ['Message', message]
-    ])}</table>
-    <p style="margin-top:24px;font-size:13px;color:#3a3a3a;">Reply to this email to respond directly.</p>`);
-
-  const userHtml = wrapEmail(`Kia ora ${escapeHtml(firstName || '')}`,
-    `<p>Thanks for your buyback enquiry. We've got the details and someone from our team will be in touch within one working day with options that fit what you're after.</p>
-    <p>If you have anything to add in the meantime, just reply to this email.</p>
-    <p style="margin-top:24px;">Ngā mihi,<br/><strong>The CampShare team</strong></p>`);
-
-  await Promise.all([
-    sendEmail(env, { from: FROM_ADDRESSES.buyback, to: NOTIFY_TO, subject: `Buyback enquiry — ${fullName || email}`, html: adminHtml, replyTo: email }),
-    sendEmail(env, { from: FROM_ADDRESSES.buyback, to: email, subject: 'Your CampShare buyback enquiry', html: userHtml })
-  ]);
-
-  return jsonResponse({ ok: true });
-}
-
-async function handleBookingEnquiry(env, data) {
-  const { vanId, vanName, firstName, email, phone, start, end, adults, children, message } = data;
-  if (!email || !vanId) return jsonResponse({ error: 'Email and van required' }, 400);
-
-  const adminHtml = wrapEmail('Booking enquiry',
-    `<p>Someone wants to book <strong>${escapeHtml(vanName || vanId)}</strong>.</p>
-    <table style="width:100%;border-collapse:separate;border-spacing:0 4px;">${rowsHtml([
-      ['Van', vanName || vanId],
-      ['Guest name', firstName],
-      ['Email', email],
-      ['Phone', phone],
-      ['Pick-up', start],
-      ['Drop-off', end],
-      ['Adults', adults],
-      ['Children', children],
-      ['Message', message]
-    ])}</table>
-    <p style="margin-top:24px;font-size:13px;color:#3a3a3a;">Reply to this email to contact the guest directly.</p>`);
-
-  const userHtml = wrapEmail(`Kia ora ${escapeHtml(firstName || '')}`,
-    `<p>We've received your booking enquiry for <strong>${escapeHtml(vanName || 'this van')}</strong>.</p>
-    <p>We'll be in touch within 24 hours to confirm availability and next steps. If you need to add anything, just reply to this email.</p>
-    <p style="margin-top:24px;">Ngā mihi,<br/><strong>The CampShare team</strong></p>`);
-
-  await Promise.all([
-    sendEmail(env, { from: FROM_ADDRESSES.booking, to: NOTIFY_TO, subject: `Booking enquiry — ${vanName || vanId}`, html: adminHtml, replyTo: email }),
-    sendEmail(env, { from: FROM_ADDRESSES.booking, to: email, subject: `Your booking enquiry — ${vanName || 'CampShare'}`, html: userHtml })
   ]);
 
   return jsonResponse({ ok: true });
@@ -241,8 +173,6 @@ export default {
       switch (url.pathname) {
         case '/api/host-apply': return await handleHostApply(env, data);
         case '/api/newsletter': return await handleNewsletter(env, data);
-        case '/api/buyback-enquiry': return await handleBuybackEnquiry(env, data);
-        case '/api/booking-enquiry': return await handleBookingEnquiry(env, data);
         case '/api/general-enquiry': return await handleGeneralEnquiry(env, data);
         default: return jsonResponse({ error: 'Not found' }, 404);
       }

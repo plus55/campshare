@@ -384,7 +384,7 @@ em.italic { font-family: var(--display); font-style: italic; font-weight: 400; }
 /* ========= Pillars (3 ways to use) ========= */
 .pillars {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
 }
 @media (max-width: 900px) { .pillars { grid-template-columns: 1fr; } }
@@ -651,6 +651,8 @@ em.italic { font-family: var(--display); font-style: italic; font-weight: 400; }
   border-radius: var(--radius);
   margin-bottom: 0.5rem;
 }
+.booking-field { min-width: 0; }
+.booking-field input { min-width: 0; width: 100%; }
 .booking-field label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--stone); }
 .booking-field input { border: 0; background: transparent; font-family: var(--body); font-size: 0.95rem; outline: none; padding: 0.15rem 0; }
 .booking-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
@@ -948,6 +950,10 @@ em.italic { font-family: var(--display); font-style: italic; font-weight: 400; }
   font-family: var(--body);
   font-size: 0.95rem;
   outline: none;
+}
+@media (max-width: 520px) {
+  .cta-form { flex-direction: column; }
+  .cta-form .btn { justify-content: center; }
 }
 .cta-form input::placeholder { color: rgba(250,246,238,0.5); }
 

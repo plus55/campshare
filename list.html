@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>List your campervan — Earn from your van | CampShare NZ</title>
-  <meta name="description" content="Earn from your hand-built campervan when you're not using it. Join CampShare's community of Kiwi owners — fully insured, fully supported." />
+  <meta name="description" content="Earn from your campervan when you're not using it. List it on CampShare, set your own rate and calendar, and pay a 5% host fee." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%232d3a2e'/><circle cx='16' cy='16' r='4' fill='%23d49a4a'/></svg>" />
 </head>
@@ -17,15 +17,14 @@
         <span>CampShare<small>Aotearoa NZ</small></span>
       </a>
       <ul class="nav-links">
-        <li><a href="browse.html">Hire a van</a></li>
+        <li><a href="index.html#updates">Hire a van</a></li>
         <li><a href="list.html" class="active">List your van</a></li>
-        <li><a href="buyback.html">Buyback</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="faq.html">FAQ</a></li>
       </ul>
       <div class="nav-cta">
         <a href="list.html" class="btn btn-ghost btn-sm">List your van</a>
-        <a href="browse.html" class="btn btn-primary btn-sm">Find a van</a>
+        <a href="index.html#updates" class="btn btn-primary btn-sm">Get updates</a>
         <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </nav>
@@ -38,15 +37,15 @@
       <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center;" class="hero-split">
         <div>
           <div class="hero-eyebrow eyebrow">For owners</div>
-          <h1>Your van pays for itself, <em>if you let it.</em></h1>
-          <p class="lead">Most CampShare vans are off the road 220 days a year. Lend yours out and let it earn while you work. We handle insurance, payments, screening — you just hand over the keys.</p>
+          <h1>Hire out your van <em>when it's parked.</em></h1>
+          <p class="lead">Hire your van out when you're not using it. We handle payments and guest ID checks. You set the rate and the calendar, and hold insurance that covers paid hire.</p>
           <div style="margin-top: 2rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
-            <a href="#apply" class="btn btn-primary">List your van</a>
+            <a href="https://app.campshare.co.nz/apply" class="btn btn-primary">List your van</a>
             <a href="#how" class="btn btn-ghost" style="color: var(--cream); border-color: var(--cream);">How it works</a>
           </div>
         </div>
 
-        <div class="calc-card">
+        <div class="calc-card" id="calculator">
           <div class="eyebrow">Earnings calculator</div>
           <h3 style="margin: 0.5rem 0 1.25rem;">How much could your van earn?</h3>
           <label style="display: block; font-size: 0.85rem; color: var(--charcoal-soft); margin-bottom: 0.4rem; font-weight: 500;">Days you'd lend it out per year</label>
@@ -55,7 +54,7 @@
             <span>0 days</span><span id="calc-value">90 days</span><span>180 days</span>
           </div>
           <div class="calc-result" id="calc-result"></div>
-          <p style="font-size: 0.75rem; color: var(--stone); text-align: center; margin-top: 1rem;">Estimate after our 20% service fee. Real earnings depend on van type, location and season.</p>
+          <p style="font-size: 0.75rem; color: var(--stone); text-align: center; margin-top: 1rem;">Estimate after our 5% host fee, before your own costs such as insurance. Real earnings depend on van type, location and season.</p>
         </div>
       </div>
     </div>
@@ -71,27 +70,27 @@
       <div class="section-head">
         <div class="copy">
           <div class="eyebrow">How it works</div>
-          <h2>From application to first booking in a fortnight.</h2>
+          <h2>From listing to first booking.</h2>
         </div>
-        <p class="lead">No tyre-kickers. We screen every guest, manage every booking and turn up if anything goes wrong.</p>
+        <p class="lead">Guests verify their ID before they book, and payments, messages and your calendar all sit in the booking app.</p>
       </div>
 
       <div class="steps">
         <div class="step">
-          <h4>Apply online</h4>
-          <p>Tell us about your van, your build story, and where it's based. We'll come back within 48 hours.</p>
+          <h4>Create your listing</h4>
+          <p>Sign up in the booking app and add your van's details, photos, nightly rate and house rules.</p>
         </div>
         <div class="step">
-          <h4>Safety check</h4>
-          <p>One of our team meets you in person to inspect the van, photograph the interior, and get you set up.</p>
+          <h4>Add your insurance</h4>
+          <p>Upload a current policy that permits paid hire. We check it before your van can go live.</p>
         </div>
         <div class="step">
           <h4>Go live</h4>
-          <p>We write your listing, professionally photograph the van, and put it in front of travellers ready to book.</p>
+          <p>Once we approve your listing, travellers can find it and ask to book.</p>
         </div>
         <div class="step">
           <h4>Earn</h4>
-          <p>Set your own calendar. Approve every booking. Get paid 48 hours after pick-up via direct credit.</p>
+          <p>Accept the bookings that suit you. Payouts go to your bank through Stripe after each trip is completed.</p>
         </div>
       </div>
     </div>
@@ -103,7 +102,7 @@
       <div class="section-head">
         <div class="copy">
           <div class="eyebrow">What's included</div>
-          <h2>We handle the boring bits.</h2>
+          <h2>What we do, and what you need.</h2>
         </div>
       </div>
 
@@ -111,36 +110,36 @@
         <div class="promise-item">
           <span class="promise-num">i.</span>
           <div>
-            <h4>Full comprehensive insurance</h4>
-            <p>Every booking is covered by our $2m commercial policy. Your guest is bonded for $2,000 of damage cover. You're never out of pocket.</p>
+            <h4>Payments</h4>
+            <p>Guests pay by card through Stripe. You keep 95% of your nightly rate, and all of any add-ons you offer.</p>
           </div>
         </div>
         <div class="promise-item">
           <span class="promise-num">ii.</span>
           <div>
-            <h4>Guest screening & ID verification</h4>
-            <p>We verify every renter's identity, licence and driving history before they ever see your address. You approve every booking.</p>
+            <h4>Guest ID verification</h4>
+            <p>Every guest must verify their driver's licence with a selfie check before their first booking.</p>
           </div>
         </div>
         <div class="promise-item">
           <span class="promise-num">iii.</span>
           <div>
-            <h4>24/7 roadside & guest support</h4>
-            <p>If something breaks on the road, the guest calls us — not you. We have repairers on retainer across NZ.</p>
+            <h4>A $500 security deposit</h4>
+            <p>Every booking carries a refundable $500 deposit from the guest for minor damage. Either of you can open a claim within 7 days of the trip ending, and we review it.</p>
           </div>
         </div>
         <div class="promise-item">
           <span class="promise-num">iv.</span>
           <div>
-            <h4>Professional photography</h4>
-            <p>One of our local photographers shoots your van so it actually looks like itself. No phone-snap listings.</p>
+            <h4>Your insurance, checked</h4>
+            <p>CampShare doesn't provide insurance. You need your own policy that permits paid hire, and it covers anything beyond the deposit. If your policy lapses, your listing is paused until you renew it.</p>
           </div>
         </div>
         <div class="promise-item">
           <span class="promise-num">v.</span>
           <div>
             <h4>You stay in control</h4>
-            <p>Block out dates anytime. Set rules. Decide who drives. Stop hosting whenever you want — no contract, no fees to leave.</p>
+            <p>Block out dates anytime. Set house rules and a minimum driver age. Pause your listing whenever you want.</p>
           </div>
         </div>
       </div>
@@ -151,9 +150,9 @@
   <section class="section section-cream" id="apply">
     <div class="wrap" style="max-width: 720px;">
       <div style="text-align: center; margin-bottom: 3rem;">
-        <div class="eyebrow">Apply to host</div>
+        <div class="eyebrow">Rather talk first?</div>
         <h2 style="margin: 0.6rem 0 1rem;">Tell us about your van.</h2>
-        <p class="lead">It takes about three minutes. We'll be in touch within two working days.</p>
+        <p class="lead">Ready to go? <a href="https://app.campshare.co.nz/apply" style="color: var(--clay); border-bottom: 1px solid var(--clay);">List your van in the booking app</a>. If you have questions first, send us the details and we'll be in touch.</p>
       </div>
 
       <form id="apply-form" style="display: grid; gap: 1rem;">
@@ -194,7 +193,7 @@
           <label>Tell us about your van</label>
           <textarea name="vanDescription" rows="4" placeholder="What's the story? Year, make, who built it, what makes it yours..." style="border: 0; background: transparent; outline: none; font-family: var(--body); font-size: 0.95rem; resize: vertical;"></textarea>
         </div>
-        <button type="submit" class="btn btn-primary" style="justify-content: center; padding: 1.1rem;">Submit application</button>
+        <button type="submit" class="btn btn-primary" style="justify-content: center; padding: 1.1rem;">Send details</button>
       </form>
     </div>
   </section>
@@ -204,14 +203,14 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand"><span class="brand-mark"></span><strong>CampShare</strong></div>
-          <p class="footer-tag">A community of Kiwi campervan owners sharing their hand-built homes with travellers.</p>
+          <p class="footer-tag">Campervan hire, direct from local owners.</p>
         </div>
-        <div class="footer-col"><h5>Hire</h5><ul><li><a href="browse.html">All vans</a></li><li><a href="browse.html?island=north">North Island</a></li><li><a href="browse.html?island=south">South Island</a></li></ul></div>
-        <div class="footer-col"><h5>Own</h5><ul><li><a href="list.html">List your van</a></li><li><a href="buyback.html">Buyback</a></li></ul></div>
+        <div class="footer-col"><h5>Hire</h5><ul><li><a href="index.html#updates">Opening updates</a></li></ul></div>
+        <div class="footer-col"><h5>Own</h5><ul><li><a href="list.html">List your van</a></li></ul></div>
         <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
-        <div class="footer-col"><h5>Legal</h5><ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li></ul></div>
+        <div class="footer-col"><h5>Legal</h5><ul><li><a href="https://app.campshare.co.nz/terms">Terms</a></li><li><a href="https://app.campshare.co.nz/privacy">Privacy</a></li></ul></div>
       </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> CampShare Aotearoa Ltd.</span><span>Ngā mihi nui — travel safe.</span></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> JC Ventures Ltd, trading as CampShare.</span><span>Ngā mihi nui — travel safe.</span></div>
     </div>
   </footer>
 
@@ -244,8 +243,8 @@
           if (!res.ok) throw new Error('Submission failed');
           applyForm.innerHTML = `
             <div style="text-align:center; padding:3rem; background:var(--sand); border-radius:var(--radius-lg);">
-              <h3>Kia ora — application received.</h3>
-              <p style="color:var(--charcoal-soft); margin-top:1rem;">We'll be in touch within two working days. Check your inbox for a confirmation.</p>
+              <h3>Kia ora — details received.</h3>
+              <p style="color:var(--charcoal-soft); margin-top:1rem;">We'll be in touch. Check your inbox for a confirmation.</p>
             </div>`;
         } catch (err) {
           btn.textContent = originalText;

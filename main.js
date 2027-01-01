@@ -40,37 +40,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Booking demo — total calculation
-  const startEl = document.getElementById('book-start');
-  const endEl = document.getElementById('book-end');
-  const totalEl = document.getElementById('book-total');
-  const priceEl = document.getElementById('book-price');
-  if (startEl && endEl && totalEl && priceEl) {
-    const price = parseFloat(priceEl.dataset.price || '0');
-    const update = () => {
-      const s = new Date(startEl.value);
-      const e = new Date(endEl.value);
-      if (!isNaN(s) && !isNaN(e) && e > s) {
-        const nights = Math.round((e - s) / 86400000);
-        totalEl.textContent = `$${(nights * price).toLocaleString()} · ${nights} night${nights !== 1 ? 's' : ''}`;
-      } else {
-        totalEl.textContent = 'Pick dates to see total';
-      }
-    };
-    startEl.addEventListener('change', update);
-    endEl.addEventListener('change', update);
-  }
-
   // Earnings calculator
   const calcInput = document.getElementById('calc-days');
   const calcResult = document.getElementById('calc-result');
   if (calcInput && calcResult) {
     const update = () => {
       const days = Math.max(0, Math.min(180, parseFloat(calcInput.value) || 0));
-      const avgNight = 175;
-      const hostKeep = 0.80; // 20% platform fee
-      const earnings = Math.round(days * avgNight * hostKeep);
-      calcResult.innerHTML = `<strong>$${earnings.toLocaleString()}</strong><span>estimated annual earnings · based on $${avgNight}/night average</span>`;
+      const exampleRate = 175; // illustrative nightly rate
+      const hostKeep = 0.95; // 5% host fee, as charged by the booking app
+      const earnings = Math.round(days * exampleRate * hostKeep);
+      calcResult.innerHTML = `<strong>$${earnings.toLocaleString()}</strong><span>estimated annual earnings · at an example rate of $${exampleRate} a night</span>`;
     };
     calcInput.addEventListener('input', update);
     update();
