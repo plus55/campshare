@@ -1,150 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>CampShare NZ — Hire a campervan from a local</title>
-  <meta name="description" content="Opening soon in New Zealand: hire a campervan direct from a local Kiwi owner, or list your own." />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%232d3a2e'/><circle cx='16' cy='16' r='4' fill='%23d49a4a'/></svg>" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampShare | Privately owned campervans for hire in New Zealand</title>
+<meta name="description" content="CampShare is a New Zealand marketplace where campervan owners hire their vans out direct. Owners can apply now.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2323472f'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='700' font-size='20' fill='%23fff'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-  <!-- Announcement -->
-  <div class="announce">
-    Opening soon · <a href="#updates">Hear when the first vans are ready →</a>
-  </div>
-
-  <!-- Header -->
-  <header class="site-header">
-    <nav class="nav" aria-label="Main">
-      <a href="index.html" class="brand">
-        <span class="brand-mark"></span>
-        <span>CampShare<small>Aotearoa NZ</small></span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="#updates">Hire a van</a></li>
-        <li><a href="list.html">List your van</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-      </ul>
-      <div class="nav-cta">
-        <a href="list.html" class="btn btn-ghost btn-sm">List your van</a>
-        <a href="#updates" class="btn btn-primary btn-sm">Get updates</a>
-        <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
-      </div>
-    </nav>
-  </header>
-
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-contour"></div>
-    <div class="hero-content">
-      <div class="hero-eyebrow eyebrow">Campervan hire, direct from the owner</div>
-      <h1 class="fade-in fade-in-1">Borrow a <em>local's</em><br/>home on wheels.</h1>
-      <p class="hero-sub fade-in fade-in-2">CampShare will connect you with local Kiwis who'll hire you their campervan. We're opening soon, and we're looking for our first owners now.</p>
-
-      <div class="fade-in fade-in-3" style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
-        <a href="list.html" class="btn btn-primary">List your van</a>
-        <a href="#updates" class="btn btn-ghost" style="color: var(--cream); border-color: var(--cream);">Tell me when it opens</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Three pillars -->
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="copy">
-          <div class="eyebrow">How CampShare works</div>
-          <h2>Two ways to roll.</h2>
-        </div>
-        <p class="lead">Hire a van for your trip, or hire out the one you own.</p>
-      </div>
-
-      <div class="pillars">
-        <a href="#updates" class="pillar">
-          <div class="pillar-icon">⛰️</div>
-          <div class="pillar-num">No. 01</div>
-          <h3>Hire from a local owner</h3>
-          <p>Soon you'll be able to book a van direct from the Kiwi who owns it. Hosts must hold hire insurance before a van can be booked, and you deal with the owner directly.</p>
-          <span class="btn-link">Get told when we open <span>→</span></span>
-        </a>
-
-        <a href="list.html" class="pillar">
-          <div class="pillar-icon">🛻</div>
-          <div class="pillar-num">No. 02</div>
-          <h3>List your own van</h3>
-          <p>Set your own nightly rate and calendar, and hire your van out when you're not using it. Listing is free, and we take a 5% host fee from each booking.</p>
-          <span class="btn-link">How hosting works <span>→</span></span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA Band -->
-  <section class="cta-band" id="updates">
-    <div class="wrap">
-      <h2>Hear when the <em>first vans</em> are ready.</h2>
-      <p>There are no vans to book yet. Leave your email and we'll tell you when there are.</p>
-      <form class="cta-form">
-        <input type="email" placeholder="you@email.com" required />
-        <button class="btn btn-primary" type="submit">Sign me up</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-brand">
-            <span class="brand-mark"></span>
-            <strong>CampShare</strong>
-          </div>
-          <p class="footer-tag">Campervan hire, direct from local owners.</p>
-        </div>
-        <div class="footer-col">
-          <h5>Hire</h5>
-          <ul>
-            <li><a href="#updates">Opening updates</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h5>Own</h5>
-          <ul>
-            <li><a href="list.html">List your van</a></li>
-            <li><a href="https://app.campshare.co.nz/policies">Host insurance</a></li>
-            <li><a href="list.html#calculator">Earnings calculator</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h5>Company</h5>
-          <ul>
-            <li><a href="about.html">About us</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="mailto:kiaora@campshare.co.nz">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h5>Legal</h5>
-          <ul>
-            <li><a href="https://app.campshare.co.nz/terms">Terms</a></li>
-            <li><a href="https://app.campshare.co.nz/privacy">Privacy</a></li>
-            <li><a href="https://app.campshare.co.nz/policies">Insurance</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year"></span> JC Ventures Ltd, trading as CampShare. Made in NZ.</span>
-        <span>Ngā mihi nui — travel safe.</span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="main.js"></script>
+<header><div class="w"><a class="name" href="index.html">CampShare</a><a href="list.html">List your van</a><a href="index.html#hiring">Hiring a van</a><a href="faq.html">Questions</a><a href="about.html">About</a><a href="https://app.campshare.co.nz/login">Log in</a></div></header>
+<main>
+<div class="w first"><div><h1>Privately owned campervans for hire in New Zealand</h1>
+<p>We haven’t opened for bookings yet. If you own a campervan you’d hire out, you can apply to list it now.</p>
+<a class="btn" href="list.html">List your van</a>
+<p><a href="#updates">Email me when there are vans to hire</a></p></div>
+<figure><img src="images/lake.jpg" width="1200" height="900" alt="A white van parked beside a gravel road above a lake, with someone sitting on the roof"><figcaption>Photo taken in New Zealand by About Maps, from Unsplash. This isn’t a CampShare van.</figcaption></figure></div>
+<section class="w"><div class="row"><h2>Who runs this</h2><div class="txt"><p class="draft">I’m Jonty. I live in Christchurch and I like travelling on my own. I started CampShare in 2026 so that people with a campervan could hire it straight to people who want one. It’s a new company and it’s just me running it.</p>
+<p><a href="about.html">More about CampShare</a></p></div></div></section>
+<section class="w"><div class="row"><h2>For owners</h2><div class="txt"><p>CampShare is a marketplace. You list your own van, set the nightly rate, and accept or decline each request. Listing is free, and we take 5% of the hire.</p>
+<table><caption>Example: five nights at $150 a night</caption><thead><tr><th></th><th>Hirer pays</th><th>Owner gets</th></tr></thead><tbody>
+<tr><th>Van hire</th><td>$750.00</td><td>$750.00</td></tr><tr><th>Hirer’s fee, 12%</th><td>$90.00</td><td></td></tr><tr><th>Owner’s fee, 5%</th><td></td><td>−$37.50</td></tr><tr class="t"><th>Total</th><td>$840.00</td><td>$712.50</td></tr></tbody></table>
+<a class="btn" href="list.html">How listing works</a></div></div></section>
+<section class="w" id="hiring"><div class="row"><h2>Hiring a van</h2><div class="txt"><p>You ask the owner for your dates. Your card is only charged if they say yes. You get the pick-up address once the booking is confirmed, and you collect the van from the owner.</p>
+<h3>If you cancel</h3>
+<table class="words"><tbody><tr><th>At least 8 days before</th><td>Full refund, less our service fee</td></tr><tr><th>2 to 7 days before</th><td>Half the hire back</td></tr><tr><th>Less than 2 days before</th><td>No refund</td></tr><tr><th>The owner cancels</th><td>Full refund</td></tr></tbody></table>
+<h3>Deposit</h3><p>We put a $500 hold on your card when the trip starts. It comes off after you return the van, unless the owner reports damage.</p>
+<h3>Insurance</h3><p><!-- insurance wording: check before launch -->The owner insures the van. CampShare doesn’t provide cover, so ask the owner what theirs includes and what the excess is.</p>
+<p><a href="faq.html">More questions and answers</a></p></div></div></section>
+<section class="w"><div class="row"><h2>Get an email when we open</h2><div class="txt"><form id="updates" data-to="/api/newsletter" data-done="Thanks. We’ll email you when there are vans to hire." style="margin:0"><label for="email">Your email address</label><div class="inline"><input id="email" name="email" type="email" autocomplete="email" required><button class="btn">Tell me</button></div><p role="status"></p></form></div></div></section>
+</main>
+<footer><div class="w"><span>JC Ventures Ltd, trading as CampShare</span><a href="https://app.campshare.co.nz/help">Help</a><a href="https://app.campshare.co.nz/policies">Booking policies</a><a href="https://app.campshare.co.nz/terms">Terms</a><a href="https://app.campshare.co.nz/privacy">Privacy</a><a href="mailto:hello@campshare.co.nz">hello@campshare.co.nz</a></div></footer>
+<script src="forms.js"></script>
 </body>
 </html>

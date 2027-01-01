@@ -1,161 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FAQ — CampShare NZ</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%232d3a2e'/><circle cx='16' cy='16' r='4' fill='%23d49a4a'/></svg>" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Questions | CampShare</title>
+<meta name="description" content="Answers about hiring and listing campervans on CampShare: cost, licences, insurance, damage, cancellations and breakdowns.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2323472f'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='700' font-size='20' fill='%23fff'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-  <header class="site-header">
-    <nav class="nav" aria-label="Main">
-      <a href="index.html" class="brand">
-        <span class="brand-mark"></span>
-        <span>CampShare<small>Aotearoa NZ</small></span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="index.html#updates">Hire a van</a></li>
-        <li><a href="list.html">List your van</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="faq.html" class="active">FAQ</a></li>
-      </ul>
-      <div class="nav-cta">
-        <a href="list.html" class="btn btn-ghost btn-sm">List your van</a>
-        <a href="index.html#updates" class="btn btn-primary btn-sm">Get updates</a>
-        <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
-      </div>
-    </nav>
-  </header>
-
-  <section style="padding: 4rem 0 2rem; background: var(--cream); border-bottom: 1px solid var(--line);">
-    <div class="wrap" style="text-align: center; max-width: 720px;">
-      <div class="eyebrow">Frequently asked</div>
-      <h1 style="margin: 0.8rem 0 1rem; font-size: clamp(2.5rem, 5vw, 4rem);">Things people <em class="text-italic">ask us.</em></h1>
-      <p class="lead">Can't find your answer? Email <a href="mailto:kiaora@campshare.co.nz" style="color: var(--clay); border-bottom: 1px solid var(--clay);">kiaora@campshare.co.nz</a></p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="faq-categories">
-        <button class="faq-cat active" data-cat="all">All questions</button>
-        <button class="faq-cat" data-cat="hiring">Hiring a van</button>
-        <button class="faq-cat" data-cat="hosting">Hosting</button>
-        <button class="faq-cat" data-cat="insurance">Insurance & safety</button>
-      </div>
-
-      <div class="faq">
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">How is CampShare different from JUCY or Britz?</summary>
-          <div class="faq-a">You hire from the van's owner rather than from a rental company. You message them before you book, and they meet you at pick-up.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">How do I book?</summary>
-          <div class="faq-a">We're not open for bookings yet. You can <a href="index.html#updates">ask us to tell you when we are</a>. When we open, you'll find a van online, pick your dates and send the host a request. You'll verify your ID before your first booking. Your card is authorised when you ask and charged when the host accepts. If a van offers instant book, it's charged straight away.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">What does it cost?</summary>
-          <div class="faq-a">You pay the host's nightly rate, any add-ons you choose, and a 12% service fee. There's also a refundable $500 security deposit, which is a hold on your card.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">What licence do I need?</summary>
-          <div class="faq-a">A valid driver's licence for the van you're hiring. You must be at least 18, and hosts can set a higher minimum age, so check the listing. If you have an overseas licence, check the <a href="https://www.nzta.govt.nz/">NZTA website</a> for the rules on driving here.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">Can I freedom camp?</summary>
-          <div class="faq-a">Only where it's allowed, and most places require a certified self-contained van. Ask the host to confirm the van's certification, and check local rules before you park up.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">How does pick-up work?</summary>
-          <div class="faq-a">You arrange a time and place with your host by message. They show you how everything works, such as water, gas and power, and then you're off.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">Can I take the van between islands?</summary>
-          <div class="faq-a">That's up to the host, so ask before you book. The ferry isn't included in the hire price.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hiring">
-          <summary class="faq-q">What if I need to cancel?</summary>
-          <div class="faq-a">Cancel more than 7 days before your trip for a full refund, or between 2 and 7 days before for 50%. There's no refund inside 2 days. If the host cancels, you get a full refund.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hosting">
-          <summary class="faq-q">How much can I earn hosting?</summary>
-          <div class="faq-a">It depends on your van, where it's based and how often it's booked. As an example, a van at $175 a night booked for 100 nights would bring in $16,625 after our 5% host fee, before your own costs. Try the calculator on the <a href="list.html">List your van page</a>.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hosting">
-          <summary class="faq-q">What if my van gets damaged?</summary>
-          <div class="faq-a">Every booking carries a $500 security deposit for minor damage. You can open a claim within 7 days of the trip ending, and we review it. Anything beyond the deposit is a claim on your own insurance. See our <a href="https://app.campshare.co.nz/policies">booking policies</a>.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hosting">
-          <summary class="faq-q">Do I have to accept every booking?</summary>
-          <div class="faq-a">No. You see each request and can decline it. If you turn on instant book, eligible bookings are confirmed automatically.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hosting">
-          <summary class="faq-q">Can I block off dates for myself?</summary>
-          <div class="faq-a">Yes. Block any dates you like on the calendar in your dashboard.</div>
-        </details>
-
-        <details class="faq-item" data-cat="hosting">
-          <summary class="faq-q">When do I get paid?</summary>
-          <div class="faq-a">After the trip is completed. Payouts go to your bank account through Stripe.</div>
-        </details>
-
-        <details class="faq-item" data-cat="insurance">
-          <summary class="faq-q">What insurance is included in a hire?</summary>
-          <div class="faq-a">CampShare doesn't provide insurance. Each host must hold their own policy that permits paid hire, and we check it before their van can be booked. Ask the host what their policy covers and what excess you'd pay. See our <a href="https://app.campshare.co.nz/policies">booking policies</a>.</div>
-        </details>
-
-        <details class="faq-item" data-cat="insurance">
-          <summary class="faq-q">What happens if I break down?</summary>
-          <div class="faq-a">Contact your host. Roadside cover depends on the van, so ask what's in place before you set off. In an emergency, call 111.</div>
-        </details>
-
-        <details class="faq-item" data-cat="insurance">
-          <summary class="faq-q">Does CampShare inspect the vans?</summary>
-          <div class="faq-a">No. We review each listing and the host's insurance, but we don't inspect vans ourselves. Look over the van with the host at pick-up, and check it has a current WOF or COF.</div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Still need help -->
-  <section class="section section-sand">
-    <div class="wrap" style="max-width: 600px; text-align: center;">
-      <div class="eyebrow">Still stuck?</div>
-      <h2 style="margin: 0.6rem 0 1rem;">Talk to a real human.</h2>
-      <p class="lead" style="margin-bottom: 2rem;">Email us and we'll get back to you.</p>
-      <a href="mailto:kiaora@campshare.co.nz" class="btn btn-primary">Email us</a>
-    </div>
-  </section>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-brand"><span class="brand-mark"></span><strong>CampShare</strong></div>
-          <p class="footer-tag">Campervan hire, direct from local owners.</p>
-        </div>
-        <div class="footer-col"><h5>Hire</h5><ul><li><a href="index.html#updates">Opening updates</a></li></ul></div>
-        <div class="footer-col"><h5>Own</h5><ul><li><a href="list.html">List your van</a></li></ul></div>
-        <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
-        <div class="footer-col"><h5>Legal</h5><ul><li><a href="https://app.campshare.co.nz/terms">Terms</a></li><li><a href="https://app.campshare.co.nz/privacy">Privacy</a></li></ul></div>
-      </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> JC Ventures Ltd, trading as CampShare.</span><span>Ngā mihi nui — travel safe.</span></div>
-    </div>
-  </footer>
-
-  <script src="main.js"></script>
+<header><div class="w"><a class="name" href="index.html">CampShare</a><a href="list.html">List your van</a><a href="index.html#hiring">Hiring a van</a><a href="faq.html" aria-current=page>Questions</a><a href="about.html">About</a><a href="https://app.campshare.co.nz/login">Log in</a></div></header>
+<main>
+<div class="w page"><h1>Questions</h1><p>If yours isn’t here, email <a href="mailto:hello@campshare.co.nz">hello@campshare.co.nz</a>.</p></div>
+<section class="w"><div class="row"><h2>Hiring</h2><div class="txt"><div class="qa"><h3>When can I book?</h3><p>Not yet. <a href="index.html#updates">Leave your email</a> and we’ll tell you when there are vans.</p><h3>What does it cost?</h3><p>The owner’s nightly rate, a 12% service fee, and any extras you choose. There’s also a $500 hold on your card, which isn’t a charge. You pay any road tolls.</p><h3>What licence do I need?</h3><p>A valid driver’s licence for the van you’re hiring. You have to be at least 18, and some owners set a higher age. If your licence is from overseas, check the <a href="https://www.nzta.govt.nz/">NZTA rules</a> on driving here.</p><h3>Can I freedom camp?</h3><p>Only where it’s allowed, and most places need a certified self-contained van. Ask the owner about the van’s certification, and check the council or DOC rules for each spot.</p><h3>Can I take it on the ferry?</h3><p>That’s up to the owner, so ask before you book. You pay for the ferry.</p><h3>What if I cancel?</h3><p>At least 8 days before, you get the hire back. From 2 to 7 days before, you get half. After that there’s no refund. Our service fee isn’t refunded if you cancel. If the owner cancels, you get everything back.</p></div></div></div></section>
+<section class="w"><div class="row"><h2>Insurance and breakdowns</h2><div class="txt"><div class="qa"><h3>Am I covered if I crash?</h3><p><!-- insurance wording: check before launch -->The owner’s policy covers the van, not CampShare. Ask them what it includes and what excess you’d pay, and get that in writing before you go.</p><h3>What if the van breaks down?</h3><p>Call the owner. They’re asked to have roadside assistance in place, so get the number at pick-up. In an emergency call 111.</p><h3>Do you inspect the vans?</h3><p>No. We check the listing and the owner’s insurance. Look over the van with the owner at pick-up, and check the certificate of fitness is current.</p></div></div></div></section>
+<section class="w"><div class="row"><h2>Listing a van</h2><div class="txt"><div class="qa"><h3>What do you take?</h3><p>5% of the hire. At $150 a night for five nights, that’s $37.50 and you get $712.50.</p><h3>Do I have to say yes?</h3><p>No. You can decline any request. If you turn on instant book, bookings are confirmed without asking you.</p><h3>When do I get paid?</h3><p>About a day after the trip ends, into your bank account through Stripe.</p><h3>What if my van is damaged?</h3><p>Report it within 7 days of the trip ending. Up to $500 can come from the hirer’s deposit. <!-- insurance wording: check before launch -->Past that, you claim on your own insurance.</p></div><p style="margin-top:26px"><a href="list.html">How listing works</a></p></div></div></section>
+</main>
+<footer><div class="w"><span>JC Ventures Ltd, trading as CampShare</span><a href="https://app.campshare.co.nz/help">Help</a><a href="https://app.campshare.co.nz/policies">Booking policies</a><a href="https://app.campshare.co.nz/terms">Terms</a><a href="https://app.campshare.co.nz/privacy">Privacy</a><a href="mailto:hello@campshare.co.nz">hello@campshare.co.nz</a></div></footer>
 </body>
 </html>
